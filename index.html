@@ -130,6 +130,29 @@
             margin-bottom: 5px;
         }
 
+        /* ストアバッジ用のスタイルを追加 */
+        .store-badges {
+            margin: 16px 0 20px;
+        }
+
+        .store-badge {
+            display: inline-block;
+            padding: 12px 12px 12px 0; /* 公式ルールに合わせた周囲のクリアスペース */
+            text-decoration: none;
+        }
+
+        .store-badge img {
+            height: 54px; /* カードのデザインに馴染むサイズ */
+            width: auto;
+            vertical-align: middle;
+        }
+
+        .ios-note {
+            margin-bottom: 0;
+            font-size: 0.92rem;
+            color: #666;
+        }
+
         .contact {
             padding: 25px 28px;
             background: #f7f7f7;
@@ -272,7 +295,17 @@
                     <strong>Platform:</strong> Android
                 </p>
 
-                <p>
+                <!-- Google Play リンクバナー -->
+                <div class="store-badges">
+                    <a href="https://play.google.com/store/apps/details?id=com.poppoly.timecodestopwatch"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="store-badge">
+                        <img src="./images/google-play-badge.png" alt="Google Play で手に入れよう">
+                    </a>
+                </div>
+
+                <p class="ios-note">
                     iOS版は今後のリリースを予定しています。
                 </p>
 
