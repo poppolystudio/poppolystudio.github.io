@@ -7,7 +7,7 @@
     <title>Poppoly Studio | Creative Apps</title>
 
     <meta name="description"
-          content="Poppoly Studio develops applications for video production, animation, and other creative fields. We provide Timecode Stopwatch.">
+          content="Poppoly Studio develops applications for video production, animation, and other creative fields. Offering Timecode Stopwatch.">
 
     <style>
         * {
@@ -24,9 +24,9 @@
                 -apple-system,
                 BlinkMacSystemFont,
                 "Segoe UI",
-                Roboto,
-                Helvetica,
-                Arial,
+                "Noto Sans JP",
+                "Hiragino Kaku Gothic ProN",
+                Meiryo,
                 sans-serif;
             line-height: 1.8;
             color: #333;
@@ -130,6 +130,29 @@
             margin-bottom: 5px;
         }
 
+        /* ストアバッジ用のスタイルを追加 */
+        .store-badges {
+            margin: 16px 0 20px;
+        }
+
+        .store-badge {
+            display: inline-block;
+            padding: 12px 12px 12px 0;
+            text-decoration: none;
+        }
+
+        .store-badge img {
+            height: 54px;
+            width: auto;
+            vertical-align: middle;
+        }
+
+        .ios-note {
+            margin-bottom: 0;
+            font-size: 0.92rem;
+            color: #666;
+        }
+
         .contact {
             padding: 25px 28px;
             background: #f7f7f7;
@@ -218,16 +241,13 @@
             <h2>About Poppoly Studio</h2>
 
             <p>
-                Poppoly Studio develops applications for
-                video production, animation,
-                and other creative fields.
+                Poppoly Studio develops applications for video production,
+                animation, and other creative fields.
             </p>
 
             <p>
-                We develop and provide applications designed
-                to support creators in their work,
-                with a focus on ease of use in
-                creative production environments.
+                We develop and provide applications designed to support creators
+                in their work, with a focus on ease of use in creative production environments.
             </p>
 
         </div>
@@ -248,22 +268,19 @@
                 </p>
 
                 <p class="app-description">
-                    Timecode Stopwatch is a professional
-                    timecode stopwatch application
+                    Timecode Stopwatch is a professional timecode stopwatch application
                     designed for video creators.
                 </p>
 
                 <p>
-                    It supports tasks that require
-                    frame-based time measurement,
-                    including video editing, animation,
-                    filming, and storyboard production.
+                    It supports tasks that require frame-based time measurement,
+                    including video editing, animation, filming, and storyboard production.
                 </p>
 
                 <h3>Features</h3>
 
                 <ul class="features">
-                    <li>8 to 120 fps & RealTime(ms)</li>
+                    <li>8 to 120 fps &amp; RealTime(ms)</li>
                     <li>Drop Frame / Non-Drop Frame Timecode</li>
                     <li>LAP recording</li>
                     <li>Timecode-based time measurement</li>
@@ -274,7 +291,17 @@
                     <strong>Platform:</strong> Android
                 </p>
 
-                <p>
+                <!-- Google Play Badge -->
+                <div class="store-badges">
+                    <a href="https://play.google.com/store/apps/details?id=com.poppoly.timecodestopwatch"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="store-badge">
+                        <img src="../images/google-play-badge-en.png" alt="Get it on Google Play">
+                    </a>
+                </div>
+
+                <p class="ios-note">
                     An iOS version is planned for a future release.
                 </p>
 
@@ -292,9 +319,8 @@
             <h2>Privacy Policy</h2>
 
             <p>
-                Please see the following privacy policies
-                for information about how Poppoly Studio
-                handles user information in its applications.
+                Please see the following privacy policies for information about how
+                Poppoly Studio handles user information in its applications.
             </p>
 
             <p>
